@@ -1,0 +1,7 @@
+metrics:
+  metric1:
+    description: 'Description of metric1'
+    target: 0.9
+  metric2:
+    description: 'Description of metric2'
+    target: 0.8
